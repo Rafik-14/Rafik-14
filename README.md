@@ -20,4 +20,4 @@ Computer science student at the University of Nyíregyháza, Hungary, focused on
 
 ## Contact
 
-I'm looking for an internship in Budapest, up to 30 hours a week. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/rafik-ksantini-4a4384396/).
+Open to work. [LinkedIn](https://www.linkedin.com/in/rafik-ksantini-4a4384396/)
